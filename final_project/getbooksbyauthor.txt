@@ -1,0 +1,3 @@
+curl http://localhost:8800/author/Chinua%20Achebe
+
+[{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}]

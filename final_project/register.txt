@@ -1,0 +1,3 @@
+curl -X POST http://localhost:8800/register -H "Content-Type: application/json" -d "{\"username\":\"testuser\",\"password\":\"testpass\"}"
+
+{"message":"User registered successfully"}
